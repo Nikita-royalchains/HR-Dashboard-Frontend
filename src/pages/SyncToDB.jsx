@@ -154,7 +154,7 @@ function SyncToDB() {
             size={18}
             className={status === "syncing" ? "animate-spin" : ""}
           />
-          {status === "syncing" ? "Syncing to PostgreSQL..." : "Sync New Data"}
+          {status === "syncing" ? "Sync New Data" : "Sync New Data"}
         </button>
 
         {status === "done" && (
