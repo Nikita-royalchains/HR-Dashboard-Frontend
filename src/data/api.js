@@ -1,4 +1,4 @@
-const BASE = 'https://hr-dashboard-backend-hw9y.onrender.com/api';
+const BASE = 'https://hr-dashboard-backend-git-260084941096.asia-south1.run.app/api';
 
 export async function fetchDashboard() {
   const res = await fetch(BASE + '/dashboard');
