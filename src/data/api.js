@@ -1,4 +1,4 @@
-const BASE = 'https://hr-dashboard-backend-git-260084941096.asia-south1.run.app/api';
+const BASE = import.meta.env.VITE_API_BASE_URL;
 
 export async function fetchDashboard() {
   const res = await fetch(BASE + '/dashboard');

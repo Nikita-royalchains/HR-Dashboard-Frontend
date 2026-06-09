@@ -28,7 +28,7 @@ function HRProcessing() {
       const form = new FormData();
       form.append("file", file);
 
-      const res = await fetch("https://hr-dashboard-backend-git-260084941096.asia-south1.run.app/api/process", { method: "POST", body: form });
+      const res = await fetch(import.meta.env.VITE_API_BASE_URL + "/process", { method: "POST", body: form });
 
       const ct = res.headers.get("content-type") || "";
       if (!res.ok) {
